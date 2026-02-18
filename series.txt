@@ -1,0 +1,28 @@
+                         Program 7
+                      Series Program
+
+//S=a-a*a*a+a*a*a*a*a-a*a*a*a*a*a*a+..... to n
+import java.util.*;
+public class series
+{
+    public static void main()
+    {
+        Scanner series=new Scanner(System.in);
+        System.out.println("Enter the value of a and n");
+        int a,i,n,j;
+        a = series.nextInt();//Input
+        n = series.nextInt();
+        double s=0;
+        for( i=1, j=1; i<=n; i=i+2, j++)
+        if( j%2==0)//If term number is even
+        {
+        s-= Math.pow(a,i);
+    }
+    else//If term number is odd
+    {
+        s+= Math.pow(a,i);
+    }
+        System.out.println("Sum of the series="+s);
+    }
+}
+        

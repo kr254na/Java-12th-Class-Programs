@@ -1,0 +1,21 @@
+                                                   Program 2                    
+                                                  Input in Java
+
+/** Write a program to input two unequal. Display the numbers after swapping their values their
+ * values in the variales without using a third variable.
+ */
+import java.util.*;
+public class numberswap 
+{ public static void main()
+    { Scanner sc=new Scanner(System.in);//creation of object of Scanner class
+        System.out.println("Enter two unequal numbers");
+        System.out.print("First Number:");
+        int first_Num=sc.nextInt();//Input by scanner class
+        System.out.print("Second Number:");
+        int second_Num=sc.nextInt();
+        first_Num= first_Num+second_Num;
+        second_Num=first_Num-second_Num;
+        first_Num=first_Num-second_Num;
+        System.out.println("First Number:"+first_Num);//output
+        System.out.println("Second Number:"+second_Num);
+    }}

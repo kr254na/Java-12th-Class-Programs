@@ -1,0 +1,19 @@
+             Variable Description Table
+       Variable      Data Type       Use
+            a               int            first term
+            i                int              power
+            n               int             power of 
+                                             last term
+            j                int            checks if
+                                            term is even 
+                                               or odd
+           s               int                 sum
+
+
+
+                          Output
+
+Enter the value of a and n
+2
+10
+Sum of the series=-419430.0

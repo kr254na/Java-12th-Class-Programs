@@ -1,0 +1,7 @@
+                                 Variable Description Table
+       Variable           Data Type          Use
+           x                      int             Store 10                                 
+
+
+                                     Output
+Even

@@ -1,0 +1,38 @@
+                                                   Program 5    
+                                          Entry Controlled Loop
+                                                 (for and while)
+
+/**Write a program to enter a number and 
+ * check whether the number is 'Twisted Prime' or not.
+*/
+import java.util.*;
+public class twistedprime//Check the twisted prime number
+{
+    public static void main()
+    {
+        Scanner sc=new Scanner(System.in);
+        System.out.print("Enter the number:");
+        int n=sc.nextInt();
+        if(n==1 || n==0)//As 1 and 0 are not prime numbers.
+       System.out.println("Not a twisted prime number");
+        int d;
+        int s=0,c=0,count=0;
+        for(int i=1;i<=n;i++)//for loop
+        if(n%i==0)//if remainder is 0
+       { c++;}
+        else
+       { c=c;}//value remains same
+       while(n!=0)//while loop
+      {d=n%10;
+       n=n/10;
+       s=s*10+d;}
+        for(int j=1;j<=s;j++)
+        if(s%j==0)
+        {count++;}//increases by 1
+        else
+        {count=count;}
+        if(count==2 && c==2)//if divisible by 1 and itself only
+        System.out.println("Twisted prime number");
+        else
+        System.out.println("It is not a twisted prime number");
+    }}

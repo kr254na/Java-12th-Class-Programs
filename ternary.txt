@@ -1,0 +1,13 @@
+                                             Program 1
+                                          Ternary Operator
+
+//* Write a program to display whether 10 is even or odd number through ternary operator.*/ 
+class ternary
+{
+   public static void main()
+   {
+       int x;//To store the number 10
+       x= 10;
+       System.out.print(x%2==0?"Even":"Odd");//If condition is true ,it is even else odd.
+    }
+}

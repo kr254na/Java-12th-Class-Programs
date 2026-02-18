@@ -1,0 +1,33 @@
+                    Variable Description Table
+  Variable          Data Type           Use
+      n                    int                number
+      c                    int           counts factorials
+      k                    int           counts numbers
+      a                    int                for loop
+
+
+                                  Output
+
+Enter the first number
+15
+Twenty prime numbers from15:
+17 
+19 
+23 
+29 
+31 
+37 
+41 
+43 
+47 
+53 
+59 
+61 
+67 
+71 
+73 
+79 
+83 
+89 
+97 
+101 

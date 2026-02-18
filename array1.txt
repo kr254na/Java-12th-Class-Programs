@@ -1,0 +1,21 @@
+       Variable Description Table		
+Variable 	Data Type          Use
+   m	    int                array
+    i	    int              for loop
+    j	    int              for loop
+   sr	 double	     square root
+
+
+                  Output
+
+Enter the number
+8
+Enter the number
+1
+Enter the number
+100
+Enter the number
+0
+1
+100
+0

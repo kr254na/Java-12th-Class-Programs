@@ -1,0 +1,26 @@
+                                     Program 6 
+                              Exit Controlled Loop
+                                  (do-while loop)
+
+/**Write a program to display twenty simultaneous 
+ * 'Prime Numbers',starting from a given number,
+ * entered by the user.
+ */
+import java.util.*;
+public class Prime
+{ public static void main(String args[])
+    {Scanner in=new Scanner(System.in);
+        int a,b,c,n,k=1;
+        System.out.println("Enter the first number");
+        n=in.nextInt();//Input
+        System.out.println("Twenty prime numbers from"+n+":");
+        do{//do while loop
+            c=0;
+            for(a=1;a<=n;a++)
+            { if(n%a==0)//checks prime number
+                c=c+1;}
+                if(c==2)
+                { System.out.println(n+" ");
+                    k=k+1;}
+                    n=n+1;}
+                    while(k<=20);}}//Checks condition after execution

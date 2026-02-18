@@ -1,0 +1,20 @@
+                                Variable Description Table
+             Variable            Data Type          Use
+                 m                    int                 array
+                  i                     int                  loop
+                 n                     int               input number
+                 a                     int                temporary
+                                                            location
+
+
+
+                                               Output
+
+Enter the number00
+Enter the number999
+Enter the number100
+Enter the number02
+Enter the number99
+Enter the number to be searched
+100
+It is present

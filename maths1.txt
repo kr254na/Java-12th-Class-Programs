@@ -1,0 +1,20 @@
+        Variable Descrption Table	
+Variable 	  Data type	 Use
+    a	      int	              Input
+    b	      int	              Input
+    c	      int	              Input
+    d            double            discriminant
+
+
+
+
+                           Output
+
+Enter a
+99
+Enter b
+00
+Enter c
+-120
+Discriminant:47520.0
+Roots are real.

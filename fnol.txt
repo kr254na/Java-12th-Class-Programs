@@ -1,0 +1,27 @@
+                                              Program 15
+                                         Function overloading
+
+/** Design a class to overload a function volume() as follows:
+ * (1) double volume(double r): with radius(r) as an argument, returns the volume of sphere.
+ * (2) double volume(double h, double r): with height (h) and radius (r) as the arguments,
+ * returns the volume of a cylinder .
+ * (3) double volume( double l, double b, double h): with length(l), breadth(b) and height(h)
+ * as the arguments ,returns the volume of a cuboid.
+ */
+public class fnovrld
+{ double volume(double r)//Pure function
+    { double V = 4/3.0* 22/7.0*r*r*r;
+        return (V);}//returns value to caller
+        double volume(double h, double r)//overloaded
+        { double V= 22/7.0*r*r*h;
+            return(V);}
+            double volume(double l,double b,double h)//overloaded
+            { double V=l*b*h;
+                return(V);}
+                public static void main()
+               {
+                    fnovrld ob=new fnovrld();//creation of object
+                    System.out.println("Volume of Sphere:"+ob.volume(7.0));;
+                    System.out.println("Cylinder Volume:"+ob.volume(7.0,0));
+                    System.out.println("Cuboid Volume:"+ob.volume(10,10,10));
+                }}

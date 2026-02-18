@@ -1,0 +1,39 @@
+                                            Program 16     
+                                            Constructor
+
+** The population of a country in a particular year can be calculated by:
+ * p*(1+r/100) at the end of year 2000, where p is the initial population and r is the 
+ * growth rate.
+ * Write a program by using a class to find a population of the country at the end of each
+ * year from 2000 to 2007.
+ * Class name:Population
+ * Data members:float p,r
+ */
+import java.util.*;
+public class constructor
+{
+    float p,r;
+   public constructor(float a, float b)// parameterised constructor
+    {
+        p=a;
+        r=b;
+    }
+  void print()
+    {
+        float q=p;
+        for(int i=2001;i<=2007;i++)
+        {
+            q*=(1+r/100);//formula
+            System.out.println(i+":"+q);
+        }
+    }
+    public static void main(String args[])
+    {
+        Scanner sc=new Scanner(System.in);//object creation
+    System.out.print("Population in year 2000:");
+    float x=sc.nextFloat();
+    System.out.print("Growth Rate:");
+    float y=sc.nextFloat();
+    constructor ob=new constructor(x,y);// object creation
+    ob.print();//invoking print method
+}}

@@ -1,0 +1,16 @@
+               Variable Description Table      
+  Variable          Data Type      Use
+       i                     int              for loop
+       c                   char          ASCII code
+
+
+
+                         Output
+
+ASCII of K is 75
+ASCII of R is 82
+ASCII of I is 73
+ASCII of S is 83
+ASCII of H is 72
+ASCII of N is 78
+ASCII of A is 65

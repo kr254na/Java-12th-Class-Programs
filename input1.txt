@@ -1,0 +1,13 @@
+                     Variable Description Table
+      Variable               Data Type             Use         
+     first_Num                  int                Number 1
+   second_Num               int                Number 2
+                                               
+
+
+                                  Output
+Enter two unequal numbers
+First Number:999
+Second Number:01
+First Number:1
+Second Number:999

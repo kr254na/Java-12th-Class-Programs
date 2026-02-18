@@ -1,0 +1,24 @@
+                                                       Program 10
+                                                  Transversal of array
+
+/** Write a program to store 4 numbers in an array and display only those numbers that are
+ * perfect squares.
+ */ 
+import java.util.*;
+public class array_sq
+{
+public static void main()
+{
+   double sr=0;
+    int i,j;
+    Scanner sc=new Scanner(System.in);
+    int m[]=new int[4];// declaration and creation of array
+    for( i=0;i<m.length;i++)//loop to enter values
+ {   System.out.println("Enter the number");
+    m[i]=sc.nextInt();}
+    for(j=0;j<m.length;j++)
+{sr=Math.sqrt(m[j]);//square root
+if((sr-Math.floor(sr))==0)
+    System.out.println(m[j]);}}
+}
+        

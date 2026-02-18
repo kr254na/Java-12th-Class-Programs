@@ -1,0 +1,31 @@
+                                                   Program 17
+                                           Constructor Overloading
+
+/** Overload a constructor compare() as-
+ * (1) void compare(int,int): to compare two integer values and print the greater of two integers
+ * (2) void compare(String,String): to compare the length of two strings and print longer of two
+ */
+import java.util.*;
+public class compare
+{
+    void compare(int a,int b)//parameterised constructor
+    {if(a>b)//numbers comparison
+    System.out.println(a);
+    else
+    System.out.println(b);
+}
+    void compare(String a, String b)//constructor overloaded
+    {
+        if(a.length()>b.length())//comparison of characters in words
+        System.out.println(a);
+        else
+        System.out.println(b);}
+        public static void main(String t, String s)//Actual parameters
+        { Scanner sc=new Scanner(System.in);
+            compare ob=new compare();//object creation
+            System.out.println("Enter two integers");
+            int p=sc.nextInt();
+            int q=sc.nextInt();
+            ob.compare(p,q);
+            ob.compare(t,s);
+        }}

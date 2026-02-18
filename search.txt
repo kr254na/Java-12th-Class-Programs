@@ -1,0 +1,31 @@
+                                                    Program 11                      
+                                                   Linear Search
+
+/** Write a program to accept 5 different numbers in a Single Dimnsional Array(SDA).Now, enter 
+ * the number and search whether the number is present or not in the list of array elements by
+ * using the 'Linear Search' technique.
+ */
+import java.util.*;
+public class linearsearch
+{
+    public static void main()
+    {
+        Scanner sc=new Scanner(System.in);
+        int m[]=new int[5];//declaration and creation
+        int i,n,a=0;
+        for(i=0;i<5;i++)//loop for input
+        {
+            System.out.print("Enter the number");
+            m[i]=sc.nextInt();
+        }
+        System.out.println("Enter the number to be searched");
+        n=sc.nextInt();
+        for(i=0;i<5;i++)//loop for searching
+        {
+            if(m[i]==n)
+            a=1;}
+            if(a==1)
+            System.out.println("It is present");
+            else
+            System.out.println("Not present");
+        }}

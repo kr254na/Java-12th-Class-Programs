@@ -1,0 +1,28 @@
+                        Variable Description Table    
+       Variable           Data type        Use       
+          ch                    int             Control
+           a                     int           First term
+           b                     int          Second term
+           i                      int             for loop
+        term                   int                sum
+        num                   int               number
+        sum                   int           sum of digits
+
+
+                                       Output 1
+ 
+1-Fibonacci series
+2- Sum of digits
+Enter your choice
+1
+0 1 1 2 3 5 8 13 21 34
+
+                                          Output 2
+
+1-Fibonacci series
+2- Sum of digits
+Enter your choice
+2
+Enter the number:
+990
+Sum:18

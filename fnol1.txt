@@ -1,0 +1,15 @@
+             Variable Description Table
+  Variable            Data Type          Use
+       r                     double           radius
+       h                    double           height
+       l                     double           length
+       b                    double          breadth
+       V                   double           Volume
+
+
+
+                                     Output
+
+Volume of Sphere:1437.3333333333335
+Cylinder Volume:0.0
+Cuboid Volume:1000.0

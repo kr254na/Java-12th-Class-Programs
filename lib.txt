@@ -1,0 +1,18 @@
+                                         Program 9             
+                                      Library Classes
+
+/** Write a program in Java input a character. Display next 5 characters.
+ */
+import java.util.*;
+public class library
+{
+    public static void main()
+    {
+        Scanner sc=new Scanner(System.in);
+        char c;
+        int i;
+        System.out.print("Enter a character:");
+        c=sc.next().charAt(0);//c will store character in ASCII code.
+        for(i=0;i<5;i++)//To print 5 Characters
+       { System.out.println(++c);}//increases by 1 to print next character
+    }}

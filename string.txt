@@ -1,0 +1,16 @@
+                                                   Program 13                     
+                                                 String Handling
+
+/** Write a program in Java to accept a word and display the ASCII code of each charcter of
+ * the word.
+ */
+public class ASCII
+{
+    public static void main(String st)//Enter the word
+    {
+        int i;
+        char c;
+        for(i=0;i<st.length();i++)
+      {  c=st.charAt(i);//Stores character
+        System.out.println("ASCII of "+c+" is "+(int)c);}//Coversion to ASCII code
+    }}

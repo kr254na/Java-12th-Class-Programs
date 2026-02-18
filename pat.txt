@@ -1,0 +1,29 @@
+                                 Program 8           
+                             Pattern Program
+
+/** Write a program to print-
+ * 11111
+ *  3333
+ *   555
+ *    77
+ *     9
+ */
+public class pat4
+{
+    public static void main()
+    {
+        int r,sp=1;
+        for(r=1; r<=5; r++)//loop for rows
+        {
+            System.out.println();
+            for(int c=1; c<=5; c++)//loop for columns
+            {
+                if(c<r)
+                System.out.print(" ");//space
+                else
+                System.out.print(sp);
+            }
+            sp=sp+2;
+        }
+    }
+}

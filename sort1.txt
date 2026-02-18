@@ -1,0 +1,41 @@
+                      Variable Descripton Table
+   Variable             Data Type             Use
+        m                      int                  array
+        i                        int                 passes
+        j                        int            compare and swap
+        t                        int            temporary location
+
+
+
+                                    Output
+
+Enter the number
+50
+Enter the number
+40
+Enter the number
+30
+Enter the number
+20
+Enter the number
+10
+Enter the number
+6
+Enter the number
+70
+Enter the number
+80
+Enter the number
+90
+Enter the number
+100
+10
+20
+30
+40
+50
+100
+90
+80
+70
+6

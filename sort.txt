@@ -1,0 +1,41 @@
+                                                Program 12                 
+                                              Bubble Sorting
+
+/**Write a program to accept a list of 10 integers . Sort the first five in ascending order 
+ * and last five in descending order. Then, Print the complete list.
+ */
+import java.util.*;
+public class array_bubblesort
+{
+    public static void main()
+    {
+        Scanner sc=new Scanner(System.in);
+        int m[]=new int[10];//creation of array
+        int i,j,t;
+        for( i=0;i<10;i++)
+      {  System.out.println("Enter the number");
+        m[i]=sc.nextInt();}//input
+        for(i=0;i<4;i++)// loop for passes
+        {
+            for(j=0;j<(4-i);j++)//loop for compare and swap
+            {
+                if(m[j]>m[j+1])
+                {
+                    t=m[j];
+                    m[j]=m[j+1];
+                    m[j+1]=t;
+                }}}
+                
+               for( i=0;i<4;i++)//loop for passes
+               {
+                   for(j=5;j<(9-i);j++)//loop for compare and swap
+                   {
+                       if(m[j]<m[j+1])
+                       {
+                           t=m[j];
+                           m[j]=m[j+1];
+                           m[j+1]=t;}}}
+                           for(i=0;i<10;i++)
+                          
+                           System.out.println(m[i]);}}
+            

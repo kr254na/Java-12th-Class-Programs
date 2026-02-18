@@ -1,0 +1,19 @@
+                       Variable Description Table
+        Variable           Data Type          Use
+            n                     int             number to
+                                                   be checked
+             i                     int               for loop
+            c                     int             numbers of
+                                                      factorial
+            d                     int           extracted digit
+            s                     int            reversed digit
+            j                      int               for loop
+        count                   int            numbers of
+                                                     factorial
+
+
+
+                                   Output
+
+Enter the number:167
+Twisted prime number

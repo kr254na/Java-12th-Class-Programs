@@ -1,0 +1,14 @@
+               Variable Description Table
+      Variable        Data Type      Use
+          c                  char         input
+          i                    int           loop
+
+
+                        Output
+
+Enter a character:A
+B
+C
+D
+E
+F

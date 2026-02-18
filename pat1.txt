@@ -1,0 +1,16 @@
+                    Variable Description Table 
+     Variable        Data Type         Use
+         r                   int           loop for rows
+         c                  int          loop for columns
+         p                  int            number to be
+                                               printed
+
+
+
+                                Output
+
+11111
+ 3333
+  555
+   77
+    9

@@ -1,0 +1,21 @@
+      Variable Description Table
+Variable     Data Type           Use
+   a               float             parameter
+   b               float             parameter
+   x               float         population in 2000
+   i                 int                for  loop
+   y              float             Growth Rate
+   q              float             Population
+
+
+                Output
+
+Population in year 2000:10000
+Growth Rate:10
+2001:11000.0
+2002:12100.0
+2003:13310.0
+2004:14641.0
+2005:16105.101
+2006:17715.611
+2007:19487.174

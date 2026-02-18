@@ -1,0 +1,26 @@
+                                                  Program 3    
+                              Java expression using maths class
+                                          and  if else construct
+/** Write a program to determine the discriminant and the nature of roots of a quadratic
+ * equation,taking a,b,c as input. If d=b*b-4ac is greater than  or equal to 0, then
+ * display 'Roots are real', otherwise display 'Roots are imaginary'.
+ */
+import java.util.*;//imports java.util package
+public class maths// Discriminant
+{ 
+    public static void main()
+    {Scanner sc=new Scanner(System.in);
+        System.out.println("Enter a");
+        int a=sc.nextInt();//Input
+        System.out.println("Enter b");
+        int b=sc.nextInt();
+        System.out.println("Enter c");
+        int c=sc.nextInt();
+        double d=Math.pow(b,2)-(4*a*c);//d=b*b-4*a*c//maths class
+        System.out.println("Discriminant:"+d);
+        if(d>=0)//if else construct
+        System.out.println("Roots are real.");//When condition is true
+        else
+        System.out.println("Roots are imaginary");// When condition is false
+    }
+}

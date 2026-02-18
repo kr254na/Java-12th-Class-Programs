@@ -1,0 +1,16 @@
+               Variable Description Table 
+       Variable         Data Type         Use
+            a               int;String       parameter
+            b               int;String       parameter
+            p                   int               input
+            q                   int               input
+
+
+
+                         Output
+
+Enter two integers
+9
+8
+9
+Krishna

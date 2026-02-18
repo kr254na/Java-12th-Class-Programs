@@ -1,0 +1,41 @@
+                                   Program 4                
+                            Switch case Program
+
+/** Using switch statement, write a menu driven program to
+ * (a) generate and display the first 10 terms of the Fibonacci series
+ * (b) find the sum of the digits of an integer that is input by the user.
+ */
+import java.util.*;//importing package
+public class switch1
+{
+    public static void main()
+    {
+        Scanner in=new Scanner(System.in);
+        System.out.println("1-Fibonacci series");
+        System.out.println("2- Sum of digits");
+        System.out.println("Enter your choice");
+        int ch= in.nextInt();//Input by user
+        switch(ch){
+            case 1:
+            int a=0,b=1;//First two fibonacci numbers
+            System.out.print(a+" "+b);
+            for(int i=3;i<=10;i++){
+                int term=a+b;
+                System.out.print(" "+term);
+                a=b;
+                b=term;}
+                break;
+                case 2:
+                System.out.println("Enter the number:");
+                int num=in.nextInt();
+                int sum=0;
+                while(num!=0){
+                    sum+=num%10;
+                    num/=10;}
+                    System.out.println("Sum:"+sum);
+                    break;
+                    default://When the input is invalid
+                    System.out.println("Invalid");
+                    break;
+                }}}
+
